@@ -1,0 +1,7 @@
+.terraform/
+aws/
+awscliv2.zip
+gitkey
+gitkey.pub
+terraform.tfstate
+terraform.tfstate.backup
